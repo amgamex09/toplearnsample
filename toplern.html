@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>سایت آموزشی من</title>
+    <style>
+body {
+    font-family: Tahoma;
+    margin: 0;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+.avatar{
+    border-radius: 50%;
+}
+header {
+    background-image: url(banner.png)  ;
+    color: rgb(0, 0, 0);
+    padding: 0px;
+}
+nav a {
+    font-size: 14px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin: 05px;
+}
+nav :hover{
+    color: red;
+    opacity: 0.60;
+    text-shadow: 4px 4px 4px gray;
+}
+
+.welcome {
+    padding: 10px;
+}
+h2{
+    font-size: 25px;
+}
+button {
+    background-color: #087e73;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+section {
+    padding: 30px;
+}
+.courses {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #ccc;
+}
+.card h3 {
+    color: #087e73;
+}
+#contact {
+    background-image: url(footer-back.png);
+    color: white;
+    padding: 20px;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logo.svg" alt="" width="80" height="80">
+            <h1>آموزش آنلاین</h1>
+            <img src="avatar.jpg" alt="" width="80" height="80" class="avatar">
+        </div>
+        <nav>
+            <a href="#">صفحه اصلی</a>
+            <a href="#courses">دوره ها</a>
+            <a href="#contac">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+        <div class="welcome">
+        <h2>به سایت آموزشی ما خوش آمدید</h2>
+        <p>اینجا می توانید مهارت های جدید یاد بگیرید.</p>
+        <button>مشاهده دوره ها</button>
+        </div>
+    </header>
+
+    <section id="courses">
+        <h2>دوره های آموزشی</h2>
+
+        <div class="courses">
+
+            <div class="card">
+                <img src="html.png" alt="" width="100%">
+                <h3>آموزش HTML</h3>
+                <p>یادگیری طراحی صفحات وب</p>
+                <p>قیمت: رایگان</p>
+                <button>خرید دوره</button>
+            </div>
+
+            <div class="card">
+                <img src="CSS.png" alt="" width="100%">
+                <h3>آموزش CSS</h3>
+                <p>زیباتر کردن صفحات وب</p>
+                <p>قیمت: ۱۰۰ هزار تومان</p>
+                <button>خرید دوره</button>
+            </div>
+
+            <div class="card">
+                <img src="Python.png" alt="" width="100%">
+                <h3>آموزش پایتون</h3>
+                <p>یادگیری برنامه نویسی</p>
+                <p>قیمت: ۲۰۰ هزار تومان</p>
+                <button>خرید دوره</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <img src="samandehi.jpg" alt="" width="80">
+        <img src="enamad6.png" alt="" width="80">
+        <h2>درباره ما</h2>
+        <p>هدف ما آموزش آسان و با کیفیت به همه علاقه مندان است.</p>
+        <br>
+        <p>ارتباط با ما: info@example.com</p>
+        <img src="TelegramIcons.png" alt="" width="50" height="50">
+        <img src="Instagram Icons.png" alt="" width="50" height="50">
+        <p>تمامی حقوق محفوظ است.</p>
+    </footer>
+
+</body>
+</html>
